@@ -7,16 +7,16 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/hertz-contrib/gzip v0.0.4
 	github.com/hertz-contrib/logger/slog v1.0.0
-	github.com/oekit/bootstrap v0.7.5
-	github.com/oekit/concurrency v0.32.0
-	github.com/oekit/core v0.14.0
-	github.com/oekit/logx v0.9.2
-	github.com/oekit/middleware v0.16.2
-	github.com/oekit/pkg v0.61.5
-	github.com/oekit/tracing v0.3.10
+	github.com/oekit/bootstrap v0.9.2
+	github.com/oekit/concurrency v0.51.0
+	github.com/oekit/core v0.23.1
+	github.com/oekit/logx v0.15.1
+	github.com/oekit/middleware v0.31.0
+	github.com/oekit/pkg v0.82.0
+	github.com/oekit/tracing v0.7.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/robfig/cron/v3 v3.0.1
-	golang.org/x/net v0.62.0
+	golang.org/x/net v0.63.0
 	google.golang.org/protobuf v1.36.12
 	modernc.org/sqlite v1.62.0
 )
@@ -37,8 +37,10 @@ require (
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/ncruces/go-strftime v1.1.0 // indirect
-	github.com/oekit/metrics v0.2.3 // indirect
-	github.com/oekit/registry v0.5.14 // indirect
+	github.com/oekit/authx v0.19.0 // indirect
+	github.com/oekit/core/transport/hertzbridge v0.1.2 // indirect
+	github.com/oekit/metrics v0.4.4 // indirect
+	github.com/oekit/registry v0.11.5 // indirect
 	github.com/pandatix/go-abnf v0.5.5 // indirect
 	github.com/prometheus/client_model v0.6.3 // indirect
 	github.com/prometheus/common v0.73.1 // indirect
@@ -49,9 +51,12 @@ require (
 	github.com/tidwall/match v1.2.0 // indirect
 	github.com/tidwall/pretty v1.3.0 // indirect
 	github.com/twitchyliquid64/golang-asm v0.15.1 // indirect
+	go.opentelemetry.io/otel v1.48.0 // indirect
+	go.opentelemetry.io/otel/trace v1.48.0 // indirect
 	golang.org/x/arch v0.33.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
+	golang.org/x/tools v0.52.1-0.20261106145633-d407941a339a // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	modernc.org/libc v1.80.2 // indirect
 	modernc.org/mathutil v1.7.1 // indirect

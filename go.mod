@@ -12,7 +12,7 @@ require (
 	github.com/oekit/core v0.23.1
 	github.com/oekit/logx v0.15.1
 	github.com/oekit/middleware v0.31.0
-	github.com/oekit/pkg v0.82.0
+	github.com/oekit/pkg v0.84.0
 	github.com/oekit/tracing v0.7.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/robfig/cron/v3 v3.0.1
@@ -37,7 +37,7 @@ require (
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/ncruces/go-strftime v1.1.0 // indirect
-	github.com/oekit/authx v0.19.1 // indirect
+	github.com/oekit/authx v0.20.0 // indirect
 	github.com/oekit/core/transport/hertzbridge v0.1.2 // indirect
 	github.com/oekit/metrics v0.4.4 // indirect
 	github.com/oekit/registry v0.11.5 // indirect

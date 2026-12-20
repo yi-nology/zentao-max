@@ -8,9 +8,9 @@ require (
 	github.com/hertz-contrib/gzip v0.0.4
 	github.com/hertz-contrib/logger/slog v1.0.0
 	github.com/oekit/bootstrap v0.9.2
-	github.com/oekit/concurrency v0.51.0
+	github.com/oekit/concurrency v0.52.0
 	github.com/oekit/core v0.23.1
-	github.com/oekit/logx v0.15.1
+	github.com/oekit/logx v0.16.0
 	github.com/oekit/middleware v0.31.0
 	github.com/oekit/pkg v0.85.0
 	github.com/oekit/tracing v0.8.0

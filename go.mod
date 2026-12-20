@@ -12,7 +12,7 @@ require (
 	github.com/oekit/core v0.23.1
 	github.com/oekit/logx v0.15.1
 	github.com/oekit/middleware v0.31.0
-	github.com/oekit/pkg v0.84.0
+	github.com/oekit/pkg v0.85.0
 	github.com/oekit/tracing v0.7.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/robfig/cron/v3 v3.0.1

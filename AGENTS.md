@@ -382,7 +382,9 @@ robfig/cron（多任务同表达式）、分页 start/end 契约（禅道 API �
 - auth.db 解密失败仅剩两种情形：`encryption.key` 被删（重新保存配置即可恢复）与
   跨机器搬迁未带密钥文件（连同 `encryption.key` 一起拷贝，或固定 `ZENTAO_ENCRYPTION_KEY`）；
   历史 hostname 漂移致败的问题已由托管密钥文件根治（legacy 回退兼容旧文件）
-- `go:embed static/*` 要求嵌入构建前先跑 copy-static，且先清空 `backend/static`
+- `go:embed all:static` 要求嵌入构建前先跑 copy-static，且先清空 `backend/static`；
+  仓库只跟踪 `backend/static/.gitkeep` 占位，全新 clone 的 `go build ./...` 可过
+  （嵌入的是空前端，发布/联调仍需 `make release` / `make build` 或 copy-static 填充真实产物）
 
 ## 服务层统一原语（2026-11-04 深度迭代，新增链路必须走这套）
 

@@ -48,7 +48,11 @@ backend/data/
 zentao-max-local-new
 
 # embedded app 模式的 build 产物 (scripts/copy-static.sh 跑 npm run build 后生成)
-backend/static/
+# 产物不入库；backend/static/ 仅在仓库保留占位文件 .gitkeep，
+# 保证全新 clone 后 //go:embed all:static 可编译（真实产物由 make release / make build
+# 或 CI 的 copy-static.sh 填充）。
+backend/static/*
+!backend/static/.gitkeep
 
 # Wails v3 构建产物
 /bin/

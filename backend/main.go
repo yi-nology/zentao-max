@@ -40,7 +40,12 @@ var (
 	authDBPath = ""
 )
 
-//go:embed static/*
+// static 目录是前端构建产物（scripts/copy-static.sh 由 frontend/dist 填充），
+// 不入库；仓库只跟踪 static/.gitkeep 占位，保证全新 clone 后 go build ./... 可过。
+// all: 前缀用于把 .gitkeep 等点文件纳入匹配——static/* 不匹配点文件，空目录下
+// 会报 "pattern static/*: no matching files found"。
+//
+//go:embed all:static
 var embeddedStaticFS embed.FS
 
 // fnComponent 启动任务组件（oekit bootstrap Component）。
